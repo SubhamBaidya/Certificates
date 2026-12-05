@@ -1,41 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0A2540&height=160&section=header&text=SUBHAM%20BAIDYA&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Data%20Science%20%7C%20AI%20%7C%20Generative%20AI&descAlignY=70&descAlign=50&descSize=16&descColor=89E9FF" />
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=SubhamBaidya&theme=gruvbox_light&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=SubhamBaidya&theme=gruvbox_light&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=SubhamBaidya&theme=gruvbox_light&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Data_Science-0A2540?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gen_AI-00BFA6?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/7_Certificates_Verified-0A2540?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <b>Verified Certificates Portfolio</b> &nbsp;|&nbsp; All documents are original & clickable
-</p>
-
----
-
-### 🎓 Professional Courses
-
-| Certificate | Issuer | Year | Status |
-| :--- | :--- | :---: | :---: |
-| [IBM - AI Apps with Python & Flask](IBM_AI_Apps_Python_Flask.pdf) | IBM / Coursera | 2026 | ✅ Verified |
-| [Google - Generative AI Learning Path](Google_GenAI_Learning_Path.pdf) | Google / Coursera | 2026 | ✅ Verified |
-| [Google Cloud - Intro to Generative AI](GoogleCloud_GenAI_Simplilearn.pdf) | Google Cloud / Simplilearn | 2026 | ✅ Verified |
-
-### 💼 Industry Job Simulations
-
-| Certificate | Company | Year | Status |
-| :--- | :--- | :---: | :---: |
-| [Deloitte - Data Analytics](Deloitte_Data_Analytics.pdf) | Deloitte / Forage | 2026 | ✅ Completed |
-| [TATA - GenAI Powered Data Analytics](TATA_GenAI_Data_Analytics.pdf) | TATA / Forage | 2026 | ✅ Completed |
-| [BCG X - Data Science](BCGX_Data_Science.pdf) | BCG X / Forage | 2026 | ✅ Completed |
-| [British Airways - Data Science](British_Airways_Data_Science.pdf) | British Airways / Forage | 2026 | ✅ Completed |
-
----
-
-### 🛠️ Core Skills
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-0A2540?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/Data_Analytics-00BFA6?style=flat-square&logo=tableau&logoColor=white" />
-  <img
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
